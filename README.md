@@ -33,4 +33,4 @@ questions from several agents; safe-default timeouts; team routing; a decision l
 through MCP.
 
 ---
-MIT licensed. Made by Wildhaven Homes LLC (Raptr, airaptr.com).
+Apache 2.0 licensed. Made by Wildhaven Homes LLC (Raptr, airaptr.com).
